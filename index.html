@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+</head>
+<body>
+  <div class="app">
+    <!-- search Bar -->
+     <div id="searchBar">
+      <input type="text"id="searchBarInput" placeholder="Search by City" autocomplete="false">
+      <button onClick = "getWeather()" id="searchIcon"> <i class="bi bi-search"></i></button>
+     </div>
+     <!-- Date & City -->
+      <div id="info">
+        <p id="date"></p>
+        <h3 id="city"></h3>
+      </div>
+
+      <!-- Weather Image -->
+        <div id="tempImg"></div>
+        
+        <!-- Description -->
+      <p id="description"></p>
+
+        <!-- Temperature -->
+         <div id="temp"></div>
+
+         <!-- Etra Info -->
+          <div id="extraInfo">
+            <div class="col">
+              <div class="info">
+                <h5>Highs</h5>
+                <p id="tempMax"></p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="info">
+                <h5>lows</h5>
+                <p id="tempMin"></p>
+              </div>
+          </div>
+      </div>
+  </div>
+</body>
+<script src="script.js"></script>
+</html>
